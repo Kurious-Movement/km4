@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.nav-toggle');const l=document.querySelector('.navlinks');if(b&&l){b.addEventListener('click',()=>l.classList.toggle('open'));}})
